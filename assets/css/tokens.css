@@ -1,4 +1,4 @@
-/* Design tokens. Monochrome: off-white canvas, charcoal ink, graded greys. No pure black. */
+/* Design tokens, synced with DESIGN.md. No values outside this file's scale. */
 
 @font-face {
   font-family: 'Mufaddhol Sans';
@@ -10,75 +10,61 @@
 }
 
 :root {
-  /* surfaces */
-  --canvas: #f3f2ee;
-  --canvas-soft: #ebe9e4;
-  --surface: #fbfaf8;
-  --charcoal: #1f1f1d;
-  --charcoal-2: #2e2d2a;
+  /* colors */
+  --primary: #1b1938;
+  --primary-deep: #0e0c1f;
+  --on-primary: #ffffff;
+  --ink: #292827;
+  --ink-mute: #73706d;
+  --ink-faint: #9a9794;
+  --canvas: #ffffff;
+  --canvas-soft: #fafaf8;
+  --surface-violet-soft: #c9b4fa;
+  --surface-teal-deep: #0e3030;
+  --surface-teal-mid: #155555;
+  --hairline: #e8e4dd;
+  --hairline-dark: #3f3a52;
+  --on-dark-mute: #bcbac9;
+  --on-dark-faint: #5a5772;
 
-  /* ink, graded by importance */
-  --ink: #1e1e1c;
-  --ink-2: #353431;
-  --ink-mute: #5c5a55;
-  --ink-faint: #686660;
+  /* typography */
+  --font-sans: 'Mufaddhol Sans', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 
-  --on-dark: #f3f2ee;
-  --on-dark-mute: #b0aea7;
-  --on-dark-faint: #8e8c85;
+  --fs-display-xxl: 64px;
+  --fs-display-xl: 48px;
+  --fs-display-lg: 28px;
+  --fs-display-md: 22px;
+  --fs-heading-lg: 20px;
+  --fs-body-lg: 18px;
+  --fs-body-md: 16px;
+  --fs-button-md: 16px;
+  --fs-button-cap: 14px;
+  --fs-caption: 14px;
+  --fs-micro: 12px;
 
-  /* lines */
-  --hairline: #dbd9d3;
-  --hairline-strong: #c3c0b9;
-  --hairline-dark: rgba(243, 242, 238, 0.14);
+  --fw-body: 460;
+  --fw-display: 540;
+  --fw-cap: 600;
+  --fw-strong: 700;
 
-  /* aliases kept for shared components and admin */
-  --primary: var(--charcoal);
-  --primary-deep: var(--charcoal-2);
-  --on-primary: var(--on-dark);
+  --lh-display: 0.96;
+  --lh-title: 1.14;
+  --lh-body: 1.5;
+  --lh-caption: 1.4;
 
-  /* typography: Adwaita Sans (bundled, variable 100-900) */
-  --font-sans: 'Mufaddhol Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-
-  --fs-display-xl: clamp(2.5rem, 5.6vw, 4.75rem);
-  --fs-display-lg: clamp(1.75rem, 3vw, 2.5rem);
-  --fs-display-md: clamp(1.375rem, 2vw, 1.75rem);
-  --fs-heading-lg: 1.25rem;
-  --fs-body-lg: clamp(1.0625rem, 1.3vw, 1.25rem);
-  --fs-body-md: 1rem;
-  --fs-button-md: 0.9375rem;
-  --fs-button-cap: 0.875rem;
-  --fs-caption: 0.875rem;
-  --fs-micro: 0.75rem;
-
-  --fw-body: 400;
-  --fw-ui: 500;
-  --fw-heading: 540;
-  --fw-display: 580;
-  --fw-cap: 520;
-  --fw-strong: 600;
-
-  --lh-display: 0.92;
-  --lh-title: 1.08;
-  --lh-body: 1.6;
-  --lh-caption: 1.45;
-
-  --ls-display: -0.055em;
-  --ls-title: -0.035em;
-  --ls-heading: -0.02em;
-  --ls-display-xl: -0.04em;
-  --ls-display-lg: -0.03em;
-  --ls-display-md: -0.02em;
-  --ls-heading-lg: -0.01em;
-  --ls-body-lg: -0.005em;
+  --ls-display-xl: -1.32px;
+  --ls-display-lg: -0.63px;
+  --ls-display-md: -0.315px;
+  --ls-heading-lg: -0.4px;
+  --ls-body-lg: -0.135px;
 
   /* radius */
   --r-xs: 4px;
   --r-sm: 6px;
-  --r-md: 10px;
-  --r-lg: 14px;
-  --r-xl: 20px;
-  --r-full: 999px;
+  --r-md: 8px;
+  --r-lg: 12px;
+  --r-xl: 16px;
+  --r-full: 9999px;
 
   /* spacing */
   --s-xxs: 2px;
@@ -90,39 +76,46 @@
   --s-xxl: 32px;
   --s-huge: 64px;
 
-  /* elevation: only the floating header and dialogs lift off the page */
-  --shadow-1: 0 1px 2px rgba(30, 30, 28, 0.06);
-  --shadow-2: 0 10px 30px -12px rgba(30, 30, 28, 0.18);
-  --shadow-float: 0 10px 28px -12px rgba(30, 30, 28, 0.16), 0 2px 8px -2px rgba(30, 30, 28, 0.06);
-  --shadow-overlay: 0 40px 90px -20px rgba(20, 20, 18, 0.45);
+  /* elevation */
+  --shadow-1: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-2: 0 8px 24px rgba(0, 0, 0, 0.12);
+  --shadow-overlay: 0 32px 80px rgba(14, 12, 31, 0.4);
+  --shadow-pill: 0 12px 32px rgba(14, 12, 31, 0.32), 0 2px 8px rgba(14, 12, 31, 0.18);
 
-  /* motion */
-  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
-  --ease-out: cubic-bezier(0.165, 0.84, 0.44, 1);
+  /* header pill */
+  --pill-h: 52px;
+  --ease-island: cubic-bezier(0.32, 0.72, 0, 1);
 
   /* layout */
-  --nav-h: 80px;
-  --pill-h: 56px;
-  --pill-top: 14px;
-  --container: 1280px;
-  --gutter: clamp(20px, 4vw, 40px);
-  --section-y: clamp(80px, 11vw, 160px);
-  --section-y-sm: clamp(56px, 7vw, 96px);
-  --grid-gap: 20px;
+  --nav-h: 72px;
+  --container: 1240px;
+  --container-narrow: 960px;
+  --gutter: clamp(20px, 4vw, 32px);
+  --section-y: clamp(64px, 8vw, 112px);
+  --section-y-sm: clamp(48px, 6vw, 80px);
+  --grid-gap: 24px;
 }
 
 @media (max-width: 1023px) {
   :root {
+    --fs-display-xxl: 48px;
+    --fs-display-xl: 36px;
     --grid-gap: 16px;
   }
 }
 
 @media (max-width: 767px) {
   :root {
-    --nav-h: 68px;
-    --pill-h: 52px;
-    --pill-top: 10px;
+    --nav-h: 64px;
+    --fs-display-xxl: 36px;
+    --fs-display-xl: 28px;
+    --fs-display-lg: 22px;
+    --fs-display-md: 20px;
+    --fs-body-lg: 16px;
     --gutter: 20px;
+    --section-y: 64px;
+    --section-y-sm: 48px;
     --grid-gap: 12px;
+    --pill-h: 48px;
   }
 }
